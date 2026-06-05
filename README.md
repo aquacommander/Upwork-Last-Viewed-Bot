@@ -5,29 +5,6 @@ Windows notification the moment a client views your proposal (within the last
 
 ---
 
-## Quick Start
-
-### 1. Install Python (if not already installed)
-Download from https://www.python.org/downloads/ — make sure to tick
-
-
-### 2. Edit credentials (optional — you can also enter them in the UI)
-```python
-YOUR_EMAIL    = "your_email@example.com"
-YOUR_PASSWORD = "your_password_here"
-```
-
-### 3. Run directly (no EXE needed)
-```bash
-pip install -r requirements.txt
-python upwork_monitor.py
-```
-
-### 4. Build a standalone EXE
-Double-click **`build_exe.bat`** — it installs all dependencies and produces
-`dist\UpworkMonitor.exe`.
-
----
 
 ## How to Use
 
